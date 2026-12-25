@@ -1,6 +1,6 @@
-[![make.fun rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/rank.svg?repo=afox63375-maker/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
-[![make.fun reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/reward.svg?repo=afox63375-maker/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
-[![make.fun](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/makefun.svg?repo=afox63375-maker/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
+[![make.fun rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/afox63375-maker/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
+[![make.fun reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/afox63375-maker/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 
 # Funniest One-Line Review of Your Own Life in 2026
 
